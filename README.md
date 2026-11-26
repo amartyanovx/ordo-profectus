@@ -15,12 +15,13 @@
 
 | Путь | Содержание |
 |---|---|
-| [`AGENTS.md`](AGENTS.md) | Операционные инструкции, проверка Vault, границы доверия, протокол Stage 2 |
+| [`AGENTS.md`](AGENTS.md) | Операционные инструкции, проверка Vault, границы доверия, протоколы Stage 2–3 |
 | [`docs/architecture.md`](docs/architecture.md) | Концепция, разделение слоёв, владение данными, поведение при отказе |
 | [`criteria/decision-criteria.md`](criteria/decision-criteria.md) | Единый алгоритм: исходы, кольца, G/Z/P, lifecycle |
 | [`radar/README.md`](radar/README.md) | Контракт радара: кольца, схема записи, процесс цикла |
+| [`learning/README.md`](learning/README.md) | Контракт Adaptive Learning Agent: пробелы, проект, задачи, оценка, адаптация |
 
-Персональные файлы (`profile/`, `radar/entries.md`, `radar/cycles.md`, `state/`, `sources/`) находятся только в Vault.
+Персональные файлы (`profile/`, `radar/entries.md`, `radar/cycles.md`, `learning/plan.md`, `learning/log.md`, `state/`, `sources/`) находятся только в Vault.
 
 ## Запуск
 
