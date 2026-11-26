@@ -1,4 +1,4 @@
-# Архитектура Personal Intelligence System
+# Архитектура Ordo Profectus
 
 **Версия:** 2.0  
 **Дата:** 2026-11-26  

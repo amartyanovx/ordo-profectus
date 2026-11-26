@@ -25,7 +25,7 @@
 ### Шаг 0. Резервная копия (обязательно)
 
 ```bash
-git bundle create ../personal-intelligence-system-backup.bundle --all
+git bundle create ../ordo-profectus-backup.bundle --all
 git tag pre-history-purge-backup
 ```
 
