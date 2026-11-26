@@ -20,7 +20,7 @@
 │ docs/architecture.md         │        │ profile/                       │
 │ criteria/decision-criteria.md│◀──────▶│ radar/entries.md, cycles.md    │
 │ radar/README.md              │  чтение│ state/status.md, decisions.md  │
-│ docs/history-purge.md        │  запись│ sources/                       │
+│                              │  запись│ sources/                       │
 └──────────────────────────────┘        └────────────────────────────────┘
         общие правила                       персональное состояние
 ```

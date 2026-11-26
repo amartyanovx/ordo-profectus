@@ -17,7 +17,6 @@
 |---|---|
 | [`AGENTS.md`](AGENTS.md) | Операционные инструкции, проверка Vault, границы доверия, протокол Stage 2 |
 | [`docs/architecture.md`](docs/architecture.md) | Концепция, разделение слоёв, владение данными, поведение при отказе |
-| [`docs/history-purge.md`](docs/history-purge.md) | Процедура очистки Git-истории от персональных данных (не выполнена) |
 | [`criteria/decision-criteria.md`](criteria/decision-criteria.md) | Единый алгоритм: исходы, кольца, G/Z/P, lifecycle |
 | [`radar/README.md`](radar/README.md) | Контракт радара: кольца, схема записи, процесс цикла |
 
@@ -46,4 +45,3 @@
 ## Безопасность
 
 - Персональные данные не коммитятся. Перед коммитом — проверка утечки по [`AGENTS.md`](AGENTS.md) § Проверка.
-- История Git переписана 2026-11-26. Старый репозиторий `amartyanovx/personal-intelligence-system` удалён; чистый публичный репозиторий — `amartyanovx/ordo-profectus`. Подробности — [`docs/history-purge.md`](docs/history-purge.md).
