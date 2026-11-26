@@ -46,4 +46,4 @@
 ## Безопасность
 
 - Персональные данные не коммитятся. Перед коммитом — проверка утечки по [`AGENTS.md`](AGENTS.md) § Проверка.
-- Персональные данные уже присутствуют в старой истории Git. Процедура очистки и требования к согласованию — [`docs/history-purge.md`](docs/history-purge.md). История не переписана.
+- История Git переписана 2026-11-26. Старый репозиторий `amartyanovx/personal-intelligence-system` удалён; чистый публичный репозиторий — `amartyanovx/ordo-profectus`. Подробности — [`docs/history-purge.md`](docs/history-purge.md).
