@@ -115,4 +115,4 @@
 - Критерии: [`criteria/decision-criteria.md`](../criteria/decision-criteria.md)
 - Инструкции агента: [`AGENTS.md`](../AGENTS.md)
 
-Персональные файлы, на которые ссылается процесс, находятся в Vault по `PIS_VAULT_PATH`: `profile/`, `radar/entries.md`, `radar/cycles.md`, `state/`.
+Персональные файлы, на которые ссылается процесс, находятся в Vault по `OBSIDIAN_VAULT_PATH`: `profile/`, `radar/entries.md`, `radar/cycles.md`, `state/`.

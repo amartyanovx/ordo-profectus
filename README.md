@@ -1,48 +1,48 @@
-# Ordo Profectus — харнесс
+# Ordo Profectus — Harness
 
-Переносимый агентный харнесс для системы профессионального развития, которая сопоставляет изменения технологической среды с профилем и целями пользователя. Stage 3 — адаптивное техническое наставничество: инженерная проблема, освоение механизмов, решение пользователя, делегирование и evidence. Репозиторий содержит только общие компоненты и **не содержит персональных данных**.
+A portable agent harness for a professional development system that maps changes in the technology landscape onto the user's profile and goals. Stage 3 is adaptive technical mentoring: an engineering problem, mastery of mechanisms, a decision by the user, delegation, and evidence. The repository contains shared components only and **holds no personal data**.
 
-Система состоит из двух слоёв:
+The system has two layers:
 
-| Слой | Расположение | Содержимое |
+| Layer | Location | Contents |
 |---|---|---|
-| Харнесс | этот Git-репозиторий | Инструкции, архитектура, общие критерии и алгоритмы, контракты, процессы, технические решения |
-| Персональное хранилище | Obsidian Vault по `PIS_VAULT_PATH` | Профиль, компетенции, цели и ограничения, ответы Q&A, источники, радар, циклы, состояние, журнал решений |
+| Harness | this Git repository | Instructions, architecture, shared criteria and algorithms, contracts, processes, technical decisions |
+| Personal store | Obsidian Vault at `OBSIDIAN_VAULT_PATH` | Profile, competencies, goals and constraints, Q&A answers, sources, radar, cycles, state, decision log |
 
-Подробнее — [`docs/architecture.md`](docs/architecture.md).
+For details, see [`docs/architecture.md`](docs/architecture.md).
 
-## Структура репозитория
+## Repository structure
 
-| Путь | Содержание |
+| Path | Contents |
 |---|---|
-| [`AGENTS.md`](AGENTS.md) | Операционные инструкции, проверка Vault, границы доверия, протоколы Stage 2 и наставничества Stage 3 |
-| [`docs/architecture.md`](docs/architecture.md) | Концепция, разделение слоёв, владение данными, поведение при отказе |
-| [`criteria/decision-criteria.md`](criteria/decision-criteria.md) | Единый алгоритм: исходы, кольца, G/Z/P, lifecycle |
-| [`radar/README.md`](radar/README.md) | Контракт радара: кольца, схема записи, процесс цикла |
-| [`learning/README.md`](learning/README.md) | Контракт Adaptive Learning Agent: наставничество, инженерные проблемы, evidence, milestones |
+| [`AGENTS.md`](AGENTS.md) | Operational instructions, Vault checks, trust boundaries, Stage 2 and Stage 3 mentoring protocols |
+| [`docs/architecture.md`](docs/architecture.md) | Concept, layer separation, data ownership, failure behavior |
+| [`criteria/decision-criteria.md`](criteria/decision-criteria.md) | Single decision algorithm: outcomes, rings, G/Z/P, lifecycle |
+| [`radar/README.md`](radar/README.md) | Radar contract: rings, record schema, cycle process |
+| [`learning/README.md`](learning/README.md) | Adaptive Learning Agent contract: mentoring, engineering problems, evidence, milestones |
 
-Персональные файлы (`profile/`, `radar/entries.md`, `radar/cycles.md`, `learning/plan.md`, `learning/log.md`, `state/`, `sources/`) находятся только в Vault.
+Personal files (`profile/`, `radar/entries.md`, `radar/cycles.md`, `learning/plan.md`, `learning/log.md`, `state/`, `sources/`) live only in the Vault.
 
-## Запуск
+## Getting started
 
-1. Задайте абсолютный путь к Vault:
+1. Set the absolute path to the Vault:
 
    ```bash
    # PowerShell
-   $env:PIS_VAULT_PATH = "D:\path\to\vault"
+   $env:OBSIDIAN_VAULT_PATH = "D:\path\to\vault"
    # bash
-   export PIS_VAULT_PATH="/d/path/to/vault"
+   export OBSIDIAN_VAULT_PATH="/d/path/to/vault"
    ```
 
-2. Откройте каталог Vault в Obsidian. Плагины не требуются: файлы — обычный Markdown.
-3. Новая агентная сессия читает [`AGENTS.md`](AGENTS.md), проверяет `PIS_VAULT_PATH` и начинает с `Dashboard.md` и `state/status.md` в Vault.
+2. Open the Vault directory in Obsidian. No plugins are required: the files are plain Markdown.
+3. A new agent session reads [`AGENTS.md`](AGENTS.md), checks `OBSIDIAN_VAULT_PATH`, and starts with `Dashboard.md` and `state/status.md` in the Vault.
 
-Если `PIS_VAULT_PATH` не задан или Vault недоступен, агент обязан остановиться с явной ошибкой. Альтернативное хранилище внутри репозитория не создаётся.
+If `OBSIDIAN_VAULT_PATH` is unset or the Vault is unreachable, the agent must stop with an explicit error. No alternative store is created inside the repository.
 
-## Статус
+## Status
 
-Текущий этап, следующий шаг и блокеры — в Vault `state/status.md`. В репозитории статус намеренно не дублируется.
+The current stage, next step, and blockers live in the Vault `state/status.md`. Status is deliberately not duplicated in the repository.
 
-## Безопасность
+## Security
 
-- Персональные данные не коммитятся. Перед коммитом — проверка утечки по [`AGENTS.md`](AGENTS.md) § Проверка.
+- Personal data is never committed. Before every commit, run the leak check described in [`AGENTS.md`](AGENTS.md) § Verification.
